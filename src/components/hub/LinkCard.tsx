@@ -10,8 +10,6 @@ export function LinkCard({ item, index }: { item: LinkItem; index: number }) {
   const my = useMotionValue(0);
   const rx = useSpring(useTransform(my, [-50, 50], [8, -8]), { stiffness: 200, damping: 20 });
   const ry = useSpring(useTransform(mx, [-50, 50], [-8, 8]), { stiffness: 200, damping: 20 });
-  const tx = useSpring(mx, { stiffness: 200, damping: 20 });
-  const ty = useSpring(my, { stiffness: 200, damping: 20 });
 
   const onMove = (e: React.MouseEvent<HTMLAnchorElement>) => {
     const r = ref.current!.getBoundingClientRect();
@@ -53,10 +51,7 @@ export function LinkCard({ item, index }: { item: LinkItem; index: number }) {
             background: `radial-gradient(220px circle at var(--mx,50%) var(--my,50%), ${item.accent}33, transparent 60%)`,
           }}
         />
-        <motion.div
-          style={{ x: tx, y: ty }}
-          className="flex items-center gap-4"
-        >
+        <div className="flex items-center gap-4">
           <div
             className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl text-2xl text-white shadow-lg sm:h-14 sm:w-14"
             style={{
@@ -84,7 +79,7 @@ export function LinkCard({ item, index }: { item: LinkItem; index: number }) {
               <HiArrowUpRight />
             </motion.span>
           </motion.div>
-        </motion.div>
+        </div>
       </div>
     </motion.a>
   );
