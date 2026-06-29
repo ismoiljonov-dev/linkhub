@@ -12,11 +12,11 @@ import { LoadingScreen } from "@/components/hub/LoadingScreen";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Link Hub — All my links in one place" },
+      { title: "Link Hub" },
       {
         name: "description",
-        content:
-          "A premium animated link hub: Instagram, Telegram, GitHub, LinkedIn, Portfolio, YouTube, Discord and X.",
+        content: 
+          "A premium animated link hub: Instagram, Telegram, GitHub, LinkedIn, Portfolio and X.",
       },
       { property: "og:title", content: "Link Hub" },
       { property: "og:description", content: "All my links, beautifully crafted." },
