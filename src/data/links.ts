@@ -30,15 +30,15 @@ export const links: LinkItem[] = [
   },
   {
     name: "Telegram",
-    handle: "t.me/ismoiljonovd",
-    url: "https://telegram.org/ismoiljonovd",
+    handle: "@ismoiljonovd",
+    url: "https://t.me/ismoiljonovd",
     icon: FaTelegram,
     gradient: "from-[#37bbfe] to-[#007dbb]",
     accent: "#37bbfe",
   },
   {
     name: "GitHub",
-    handle: "github.com/ismoiljonov-dev",
+    handle: "@ismoiljonov-dev",
     url: "https://github.com/ismoiljonov-dev",
     icon: FaGithub,
     gradient: "from-[#6e7681] to-[#1f2328]",
@@ -46,7 +46,7 @@ export const links: LinkItem[] = [
   },
   {
     name: "LinkedIn",
-    handle: "/in/dilshodbekismoiljonov",
+    handle: "@dilshodbekismoiljonov",
     url: "https://linkedin.com/in/dilshodbekismoiljonov",
     icon: FaLinkedin,
     gradient: "from-[#0a66c2] to-[#004182]",
